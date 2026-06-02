@@ -2,7 +2,7 @@ namespace OOPs_CSharp.Models
 {
     public class Person
     {
-        private string name;
+        private string name = "";
 
         public string Name
         {
@@ -11,5 +11,7 @@ namespace OOPs_CSharp.Models
         }
 
         public int Age { get; set; }
+
+        public string Email { get; set; } = "";
     }
 }
