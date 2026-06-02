@@ -2,7 +2,14 @@ namespace OOPs_CSharp.Models
 {
     public class Person
     {
-        public string Name;
-        public int Age;
+        private string name;
+
+        public string Name
+        {
+            get { return name; }
+            set { name = value; }
+        }
+
+        public int Age { get; set; }
     }
 }

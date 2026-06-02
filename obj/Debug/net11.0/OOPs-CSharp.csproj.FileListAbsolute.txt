@@ -12,3 +12,4 @@ C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\refint\OOPs-CSharp.dll
 C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\OOPs-CSharp.pdb
 C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\OOPs-CSharp.genruntimeconfig.cache
 C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\ref\OOPs-CSharp.dll
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\OOPs-CSharp.sourcelink.json
