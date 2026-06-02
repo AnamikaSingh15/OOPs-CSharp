@@ -1,0 +1,14 @@
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\bin\Debug\net11.0\OOPs-CSharp.exe
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\bin\Debug\net11.0\OOPs-CSharp.deps.json
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\bin\Debug\net11.0\OOPs-CSharp.runtimeconfig.json
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\bin\Debug\net11.0\OOPs-CSharp.dll
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\bin\Debug\net11.0\OOPs-CSharp.pdb
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\OOPs-CSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\OOPs-CSharp.AssemblyInfoInputs.cache
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\OOPs-CSharp.AssemblyInfo.cs
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\OOPs-CSharp.csproj.CoreCompileInputs.cache
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\OOPs-CSharp.dll
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\refint\OOPs-CSharp.dll
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\OOPs-CSharp.pdb
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\OOPs-CSharp.genruntimeconfig.cache
+C:\Users\KIIT0001\Desktop\OOPs-CSharp\obj\Debug\net11.0\ref\OOPs-CSharp.dll
